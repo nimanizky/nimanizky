@@ -1,7 +1,7 @@
 # 0xrzkyx
 
 # About
-Into systematic and algoritmic. System, Paradox, Performance. money (as computational system), computational linguistic, and agent system. gym and cardio maxxing
+Into system and algorithm. System, Paradox, Performance. money (as computational system), computational linguistic, and agent system. gym and cardio maxxing
 
 
 # Expertise
